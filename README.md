@@ -35,14 +35,14 @@ Compartilho meus projetos, estudos e minha evolução em Engenharia de Software.
 
 ### Tipos de teste
 
-![Unit Testing](https://img.shields.io/badge/Unit-Testing-005571?style=for-the-badge)
-![Integration Testing](https://img.shields.io/badge/Integration-Testing-005571?style=for-the-badge)
-![API Testing](https://img.shields.io/badge/API-Testing-005571?style=for-the-badge)
-![E2E Testing](https://img.shields.io/badge/E2E-Testing-005571?style=for-the-badge)
-![Functional Testing](https://img.shields.io/badge/Functional-Testing-005571?style=for-the-badge)
-![Non--Functional Testing](https://img.shields.io/badge/Non--Functional-Testing-005571?style=for-the-badge)
-![Regression Testing](https://img.shields.io/badge/Regression-Testing-005571?style=for-the-badge)
-![Performance Testing](https://img.shields.io/badge/Performance-Testing-005571?style=for-the-badge)
+![Unit Testing](https://img.shields.io/badge/Unit_Testing-005571?style=for-the-badge)
+![Integration Testing](https://img.shields.io/badge/Integration_Testing-005571?style=for-the-badge)
+![API Testing](https://img.shields.io/badge/API_Testing-005571?style=for-the-badge)
+![E2E Testing](https://img.shields.io/badge/E2E_Testing-005571?style=for-the-badge)
+![Functional Testing](https://img.shields.io/badge/Functional_Testing-005571?style=for-the-badge)
+![Non-Functional Testing](https://img.shields.io/badge/Non--Functional_Testing-005571?style=for-the-badge)
+![Regression Testing](https://img.shields.io/badge/Regression_Testing-005571?style=for-the-badge)
+![Performance Testing](https://img.shields.io/badge/Performance_Testing-005571?style=for-the-badge)
 
 ## ⚙️ Backend Development
 
