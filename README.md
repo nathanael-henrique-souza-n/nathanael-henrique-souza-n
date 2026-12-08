@@ -80,7 +80,8 @@ Compartilho meus projetos, estudos e minha evolução em Engenharia de Software.
 
 ## 📌 Projetos em Destaque
 
-- **Desenvolvido** — desenvolvimento back-end, arquitetura de software e testes.
+- **Desenvolvideo** — desenvolvimento back-end, arquitetura de software e testes.
+- **Product API** — desenvolvimento back-end com foco em arquitetura, organização de código, validação e qualidade de software.
 - **Cypress E2E Automation** — automação de testes end-to-end e validação de fluxos funcionais.
 - **Playwright Automation** — estudos e implementação de automação com Playwright.
 
