@@ -26,7 +26,7 @@ Compartilho meus projetos, estudos e minha evolução em Engenharia de Software.
 
 ### Ferramentas e frameworks
 
-![Cypress](https://img.shields.io/badge/Cypress-Testing_Framework-17202C?style=for-the-badge&logo=cypress&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-Browser_Automation-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![SuperTest](https://img.shields.io/badge/SuperTest-API_Testing-000000?style=for-the-badge)
 ![k6](https://img.shields.io/badge/k6-Performance_Testing-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
