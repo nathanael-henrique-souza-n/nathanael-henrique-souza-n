@@ -28,19 +28,19 @@ Compartilho meus projetos, estudos e minha evolução em Engenharia de Software.
 
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![SuperTest](https://img.shields.io/badge/SuperTest-000000?style=for-the-badge)
-![k6](https://img.shields.io/badge/k6-Performance_Testing-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
+![SuperTest](https://img.shields.io/badge/SuperTest-API_Testing-000000?style=for-the-badge)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
 ![Chai](https://img.shields.io/badge/Chai-A30701?style=for-the-badge&logo=chai&logoColor=white)
-![Bun Test](https://img.shields.io/badge/Bun_Test-000000?style=for-the-badge&logo=bun&logoColor=white)
+![Bun Test](https://img.shields.io/badge/Bun_Test-Test_Runner-000000?style=for-the-badge&logo=bun&logoColor=white)
 
-### Tipos de teste e práticas de qualidade
+### Tipos de teste
 
-![Unit Testing](https://img.shields.io/badge/Unit_Testing-005571?style=for-the-badge)
+![Unit Testing](https://img.shields.io/badge/Unit-Testing-005571?style=for-the-badge)
 ![Integration Testing](https://img.shields.io/badge/Integration-Testing-005571?style=for-the-badge)
 ![API Testing](https://img.shields.io/badge/API-Testing-005571?style=for-the-badge)
 ![E2E Testing](https://img.shields.io/badge/E2E-Testing-005571?style=for-the-badge)
 ![Functional Testing](https://img.shields.io/badge/Functional-Testing-005571?style=for-the-badge)
-![Non-Functional Testing](https://img.shields.io/badge/Non_Functional-Testing-005571?style=for-the-badge)
+![Non--Functional Testing](https://img.shields.io/badge/Non--Functional-Testing-005571?style=for-the-badge)
 ![Regression Testing](https://img.shields.io/badge/Regression-Testing-005571?style=for-the-badge)
 ![Performance Testing](https://img.shields.io/badge/Performance-Testing-005571?style=for-the-badge)
 
