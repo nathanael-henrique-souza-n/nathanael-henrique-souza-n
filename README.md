@@ -31,7 +31,7 @@ Compartilho meus projetos, estudos e minha evolução em Engenharia de Software.
 ![SuperTest](https://img.shields.io/badge/SuperTest-000000?style=for-the-badge)
 ![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
 ![Chai](https://img.shields.io/badge/Chai-A30701?style=for-the-badge&logo=chai&logoColor=white)
-![Bun Test](https://img.shields.io/badge/Bun_Test-Test_Runner-000000?style=for-the-badge&logo=bun&logoColor=white)
+![Bun Test](https://img.shields.io/badge/Bun_Test-000000?style=for-the-badge&logo=bun&logoColor=white)
 
 ### Tipos de teste
 
